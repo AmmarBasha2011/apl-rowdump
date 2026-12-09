@@ -1,20 +1,20 @@
 {
-  "name": "rowdump",
-  "package": "rowdump",
-  "version": "1.0.0",
-  "title": "مكتبة rowdump — مكتبة rowdump للغة APL للغة APL",
-  "description": "مكتبة rowdump للغة APL. كلمات عربية للغة APL تلف حزمة rowdump.",
-  "entry": "rowdump_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rowdump"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rowdump"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rowdump"
+ "name": "rowdump",
+ "package": "rowdump",
+ "version": "1.0.0",
+ "title": "مكتبة rowdump للغة APL",
+ "description": "مكتبة rowdump للغة APL. كلمات عربية للغة APL تلف حزمة rowdump.",
+ "entry": "rowdump_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rowdump"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rowdump"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rowdump"
 }
