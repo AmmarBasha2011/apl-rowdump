@@ -3,7 +3,7 @@
  "package": "rowdump",
  "version": "1.0.0",
  "title": "مكتبة rowdump للغة APL",
- "description": "مكتبة rowdump للغة APL. كلمات عربية للغة APL تلف حزمة rowdump.",
+ "description": "طباعة الجداول المنسّقة في الطرفية بأسماء عربية: الأعمدة والصفوف.",
  "entry": "rowdump_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
