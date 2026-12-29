@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة rowdump للغة APL
 
 مكتبة rowdump للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rowdump`.
